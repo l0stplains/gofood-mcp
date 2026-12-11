@@ -1,0 +1,89 @@
+{
+  "orders": [
+    {
+      "number": "GF-ORDER-101",
+      "state": 4,
+      "outletUid": "outlet-ramen-001",
+      "customerUid": "CUST-SECRET-001",
+      "driverUid": "DRV-SECRET-002",
+      "createTime": "2026-12-08T12:00:00Z",
+      "totalAmount": { "currencyCode": "IDR", "units": "45000", "nanos": 0 },
+      "outlet": { "uid": "outlet-ramen-001", "displayName": "Ichiban Sample Ramen, Gambir" },
+      "destination": {
+        "label": "My Secret Home Apt 99B",
+        "notes": "Leave at guard post, code 4421",
+        "location": { "latitude": -6.999999, "longitude": 106.999999 },
+        "addressInfo": { "locality": "Menteng", "city": "Jakarta Pusat" }
+      },
+      "cart": {
+        "items": [
+          {
+            "uid": "item-shoyu",
+            "displayName": "Chicken Shoyu Ramen",
+            "quantity": 1,
+            "price": { "currencyCode": "IDR", "units": 36000, "nanos": 0 },
+            "variants": [
+              { "uid": "var-noodle", "displayName": "Tipe Mie", "optionUid": "opt-straight", "optionName": "Mie Lurus" }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "number": "GF-ORDER-102",
+      "state": 4,
+      "outletUid": "outlet-ramen-001",
+      "customerUid": "CUST-SECRET-001",
+      "driverUid": "DRV-SECRET-003",
+      "createTime": "2026-11-10T12:00:00Z",
+      "totalAmount": { "currencyCode": "IDR", "units": 39000, "nanos": 0 },
+      "outlet": { "uid": "outlet-ramen-001", "displayName": "Ichiban Sample Ramen, Gambir" },
+      "cart": {
+        "items": [
+          {
+            "uid": "item-gyoza",
+            "displayName": "Pan-Fried Gyoza (4 pcs)",
+            "quantity": 1,
+            "price": { "currencyCode": "IDR", "units": 24000, "nanos": 0 },
+            "variants": []
+          }
+        ]
+      }
+    },
+    {
+      "number": "GF-ORDER-103",
+      "state": 4,
+      "outletUid": "outlet-sate-002",
+      "customerUid": "CUST-SECRET-001",
+      "driverUid": "DRV-SECRET-004",
+      "createTime": "2026-11-01T18:30:00Z",
+      "totalAmount": { "currencyCode": "IDR", "units": 54000, "nanos": 0 },
+      "outlet": { "uid": "outlet-sate-002", "displayName": "Warung Sate Sample, Menteng" },
+      "cart": {
+        "items": [
+          {
+            "uid": "item-sate-special",
+            "displayName": "Sate Ayam Sample 10 Tusuk",
+            "quantity": 2,
+            "price": { "currencyCode": "IDR", "units": 24000, "nanos": 0 },
+            "variants": []
+          }
+        ]
+      }
+    },
+    {
+      "number": "GF-ORDER-CANCELLED",
+      "state": 5,
+      "outletUid": "outlet-closed-003",
+      "customerUid": "CUST-SECRET-001",
+      "createTime": "2026-12-09T10:00:00Z",
+      "totalAmount": { "currencyCode": "IDR", "units": 999000, "nanos": 0 },
+      "outlet": { "uid": "outlet-closed-003", "displayName": "Toko Tutup Sample" },
+      "cart": {
+        "items": [
+          { "uid": "item-x", "displayName": "Cancelled Dish", "quantity": 1, "price": { "units": 999000 }, "variants": [] }
+        ]
+      }
+    }
+  ]
+}

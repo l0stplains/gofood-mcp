@@ -1,0 +1,66 @@
+{
+  "name": "gofood-mcp",
+  "version": "0.1.0",
+  "description": "Unofficial read-only GoFood client library and MCP server for personal AI agents",
+  "license": "MIT",
+  "author": "l0stplains",
+  "homepage": "https://github.com/l0stplains/gofood-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/l0stplains/gofood-mcp/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/l0stplains/gofood-mcp.git"
+  },
+  "keywords": [
+    "gofood",
+    "gojek",
+    "mcp",
+    "model-context-protocol",
+    "ai",
+    "indonesia"
+  ],
+  "type": "module",
+  "bin": {
+    "gofood-mcp": "./dist/cli.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepare": "npm run build",
+    "typecheck": "tsc -p tsconfig.check.json --noEmit",
+    "lint": "eslint src tests",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "check": "npm run typecheck && npm run lint && npm run build && npm run test"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.0",
+    "ws": "^8.18.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.20.0",
+    "@types/node": "^22.13.0",
+    "@types/ws": "^8.5.14",
+    "eslint": "^9.20.0",
+    "typescript": "^5.8.0",
+    "typescript-eslint": "^8.24.0",
+    "vitest": "^3.0.0"
+  }
+}

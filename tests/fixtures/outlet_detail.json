@@ -1,0 +1,123 @@
+{
+  "uid": "outlet-ramen-001",
+  "offeringToken": "offer-tok-ramen-live",
+  "priceLevel": 2,
+  "ratings": { "average": 4.8, "total": 1240 },
+  "core": {
+    "displayName": "Ichiban Sample Ramen, Gambir",
+    "status": 1,
+    "location": { "latitude": -6.17664, "longitude": 106.83061 },
+    "address": { "locality": "Gambir", "district": "Gambir", "city": "Jakarta Pusat" }
+  },
+  "delivery": {
+    "deliverable": true,
+    "distanceKm": 1.24,
+    "etaRange": { "min": 20, "max": 30 },
+    "deliveryFee": {
+      "deliveryFeeOriginal": 14000,
+      "deliveryFeeFinal": 9000,
+      "deliveryFeeHighlighted": true
+    }
+  },
+  "offerPreviews": [
+    {
+      "uid": "promo-1",
+      "title": "Diskon 30%, maks. 25rb",
+      "description": "Min. pembelian 50rb"
+    }
+  ],
+  "catalog": {
+    "sections": [
+      {
+        "displayName": "Signature Ramen",
+        "items": [
+          {
+            "uid": "item-shoyu",
+            "displayName": "Chicken Shoyu Ramen",
+            "description": "<b>Savory</b> broth with grilled chicken.",
+            "status": 1,
+            "price": { "currencyCode": "IDR", "units": 42000, "nanos": 0 },
+            "sellingPrice": { "currencyCode": "IDR", "units": 36000, "nanos": 0 },
+            "isLiked": true,
+            "orderCount": 320,
+            "variants": [
+              {
+                "uid": "var-noodle",
+                "displayName": "Tipe Mie",
+                "rules": {
+                  "selection": { "type": 1, "minQuantity": 1, "maxQuantity": 1, "required": true }
+                },
+                "options": [
+                  {
+                    "uid": "opt-straight",
+                    "displayName": "Mie Lurus",
+                    "status": 1,
+                    "price": { "currencyCode": "IDR", "units": 0, "nanos": 0 }
+                  },
+                  {
+                    "uid": "opt-curly",
+                    "displayName": "Mie Keriting",
+                    "status": 1,
+                    "price": { "currencyCode": "IDR", "units": 3000, "nanos": 0 }
+                  },
+                  {
+                    "uid": "opt-soldout",
+                    "displayName": "Mie Udon",
+                    "status": 2,
+                    "price": { "currencyCode": "IDR", "units": 0, "nanos": 0 }
+                  }
+                ]
+              },
+              {
+                "uid": "var-addon",
+                "displayName": "Add-on",
+                "rules": {
+                  "selection": { "type": 0, "minQuantity": 0, "maxQuantity": 2, "required": false }
+                },
+                "options": [
+                  {
+                    "uid": "opt-egg",
+                    "displayName": "Ajitama Egg",
+                    "status": 1,
+                    "price": { "currencyCode": "IDR", "units": 7000, "nanos": 0 }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "uid": "item-gyoza",
+            "displayName": "Pan-Fried Gyoza (4 pcs)",
+            "description": "Crispy chicken dumplings.",
+            "status": 1,
+            "price": { "currencyCode": "IDR", "units": 24000, "nanos": 0 },
+            "isLiked": false,
+            "orderCount": 140,
+            "variants": []
+          },
+          {
+            "uid": "item-soldout",
+            "displayName": "Seasonal Truffle Ramen",
+            "description": "Out of stock dish.",
+            "status": 2,
+            "price": { "currencyCode": "IDR", "units": 85000, "nanos": 0 },
+            "variants": []
+          }
+        ]
+      },
+      {
+        "displayName": "Drinks",
+        "items": [
+          {
+            "uid": "item-ocha",
+            "displayName": "Cold Ocha",
+            "description": "Unsweetened green tea.",
+            "status": 1,
+            "price": { "currencyCode": "IDR", "units": 12000, "nanos": 0 },
+            "variants": []
+          }
+        ]
+      }
+    ]
+  }
+}

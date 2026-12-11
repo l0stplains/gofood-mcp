@@ -1,0 +1,16 @@
+# Local research notes
+research/
+
+# Node / TypeScript
+node_modules/
+dist/
+coverage/
+*.log
+
+# Local secrets, browser sessions, and user data
+.env
+.env.*
+*.har
+*.cookies
+browser-profile/
+locations.json

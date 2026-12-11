@@ -1,0 +1,45 @@
+{
+  "success": true,
+  "menu_items": [
+    {
+      "id": "item-shoyu",
+      "name": "Chicken Shoyu Ramen",
+      "original_price": 42000,
+      "final_price": 31000,
+      "average_rating": 4.9,
+      "restaurant_info": {
+        "id": "outlet-ramen-001",
+        "name": "Ichiban Sample Ramen, Gambir",
+        "delivery_details": {
+          "distance_in_km": 1.24,
+          "meal_eta": { "min": 20, "max": 30, "minutes": 24 }
+        },
+        "consolidated_discount": {
+          "total_discount": 11000,
+          "tagline": "Diskon 26%",
+          "short_tagline": "26% off"
+        }
+      }
+    },
+    {
+      "id": "item-sate-special",
+      "name": "Sate Ayam Sample 10 Tusuk",
+      "original_price": 32000,
+      "final_price": 24000,
+      "average_rating": 4.7,
+      "restaurant_info": {
+        "id": "outlet-sate-002",
+        "name": "Warung Sate Sample, Menteng",
+        "delivery_details": {
+          "distance_in_km": 2.4,
+          "meal_eta": { "min": 25, "max": 35, "minutes": 30 }
+        },
+        "consolidated_discount": {
+          "total_discount": 8000,
+          "tagline": "Diskon 25%",
+          "short_tagline": "25% off"
+        }
+      }
+    }
+  ]
+}

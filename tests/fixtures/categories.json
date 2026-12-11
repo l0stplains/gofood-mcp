@@ -1,0 +1,26 @@
+{
+  "collections": [
+    { "id": "NEAR_ME", "code": "NEAR_ME" },
+    { "id": "FINAL_CHEAP_WEB_APP", "code": "FINAL_CHEAP_WEB_APP" }
+  ],
+  "cuisines": [
+    {
+      "id": "JAPANESE",
+      "code": "TAXO_V2_JAPANESE",
+      "copywriting": { "en": "Japanese", "id": "Jepang" },
+      "type": "CUISINE"
+    },
+    {
+      "id": "NOODLES",
+      "code": "TAXO_V2_NOODLES",
+      "copywriting": { "en": "Noodles", "id": "Bakmie" },
+      "type": "CUISINE"
+    },
+    {
+      "id": "SATE",
+      "code": "TAXO_V2_SATE",
+      "copywriting": { "en": "Sate", "id": "Sate" },
+      "type": "CUISINE"
+    }
+  ]
+}

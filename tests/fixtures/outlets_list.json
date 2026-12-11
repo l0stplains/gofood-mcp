@@ -1,0 +1,84 @@
+{
+  "nextPageToken": "page-2-token",
+  "pageSize": 12,
+  "outlets": [
+    {
+      "uid": "bonanza",
+      "core": { "displayName": "Sentinel Should Be Filtered" }
+    },
+    {
+      "uid": "outlet-ramen-001",
+      "offeringToken": "offer-tok-ramen-001",
+      "priceLevel": 2,
+      "ratings": { "average": 4.8, "total": 1240 },
+      "core": {
+        "displayName": "Ichiban Sample Ramen, Gambir",
+        "status": 1,
+        "badges": [],
+        "tags": [{ "displayName": "Japanese" }, { "displayName": "Noodles" }]
+      },
+      "delivery": {
+        "deliverable": true,
+        "distanceKm": 1.24,
+        "etaRange": { "min": 20, "max": 30 },
+        "deliveryFee": {
+          "deliveryFeeOriginal": 14000,
+          "deliveryFeeFinal": 9000,
+          "deliveryFeeHighlighted": true
+        }
+      },
+      "offerPreviews": [
+        {
+          "uid": "promo-1",
+          "title": "Diskon 30%, maks. 25rb",
+          "description": "Min. pembelian 50rb"
+        }
+      ]
+    },
+    {
+      "uid": "outlet-sate-002",
+      "offeringToken": "offer-tok-sate-002",
+      "priceLevel": 1,
+      "ratings": { "average": 4.6, "total": 480 },
+      "core": {
+        "displayName": "Warung Sate Sample, Menteng",
+        "status": 1,
+        "badges": [{ "title": "Ad" }],
+        "tags": [{ "displayName": "Sate" }]
+      },
+      "delivery": {
+        "deliverable": true,
+        "distanceKm": 2.4,
+        "etaRange": { "min": 25, "max": 35 },
+        "deliveryFee": {
+          "deliveryFeeOriginal": 12000,
+          "deliveryFeeFinal": 12000,
+          "deliveryFeeHighlighted": false
+        }
+      },
+      "offerPreviews": []
+    },
+    {
+      "uid": "outlet-closed-003",
+      "priceLevel": 2,
+      "ratings": { "average": 4.9, "total": 200 },
+      "core": {
+        "displayName": "Toko Tutup Sample",
+        "status": 2,
+        "badges": [],
+        "tags": [{ "displayName": "Bakery" }]
+      },
+      "delivery": {
+        "deliverable": false,
+        "distanceKm": 0.9,
+        "etaRange": { "min": 15, "max": 25 },
+        "deliveryFee": {
+          "deliveryFeeOriginal": 10000,
+          "deliveryFeeFinal": 10000,
+          "deliveryFeeHighlighted": false
+        }
+      },
+      "offerPreviews": []
+    }
+  ]
+}

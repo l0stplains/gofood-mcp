@@ -1,0 +1,84 @@
+{
+  "outletUid": "outlet-ramen-001",
+  "distanceKm": 1.24,
+  "delivery": { "deliverable": true, "distanceKm": 1.24 },
+  "totalCost": { "currencyCode": "IDR", "units": 88500, "nanos": 0 },
+  "totalSavings": { "currencyCode": "IDR", "units": 0, "nanos": 0 },
+  "priceDetails": {
+    "outletFee": { "originalAmount": { "units": 4500 }, "amount": { "units": 4500 } },
+    "deliveryFee": { "originalAmount": { "units": 14000 }, "amount": { "units": 14000 } },
+    "platformFee": { "originalAmount": { "units": 2000 }, "amount": { "units": 2000 } },
+    "reimbursementFee": { "originalAmount": { "units": 0 }, "amount": { "units": 0 } }
+  },
+  "deliveryOptions": [
+    {
+      "deliveryOptionType": 4,
+      "enabled": true,
+      "eta": { "seconds": 1200 },
+      "paymentOptions": [
+        {
+          "orderDisabled": false,
+          "priceDetail": {
+            "outletFee": { "originalAmount": { "units": 4500 }, "amount": { "units": 4500 } },
+            "deliveryFee": { "originalAmount": { "units": 14000 }, "amount": { "units": 4000 } },
+            "platformFee": { "originalAmount": { "units": 2000 }, "amount": { "units": 2000 } },
+            "reimbursementFee": { "originalAmount": { "units": 0 }, "amount": { "units": 0 } }
+          },
+          "totalCost": { "currencyCode": "IDR", "units": 82500, "nanos": 0 },
+          "totalSavings": { "currencyCode": "IDR", "units": 10000, "nanos": 0 },
+          "discounts": [
+            {
+              "uid": "disc-ongkir-plus",
+              "title": "Diskon ongkir",
+              "amount": { "units": 10000 },
+              "cartAmount": { "units": 0 },
+              "deliveryAmount": { "units": 10000 }
+            }
+          ],
+          "paymentMethods": [
+            {
+              "method": 4,
+              "title": "GoPay",
+              "amount": { "currencyCode": "IDR", "units": 987654, "nanos": 0 },
+              "token": "SECRET_SYNTHETIC_WALLET_TOKEN_DO_NOT_LEAK",
+              "maskedCardNumber": "4111-XXXX-XXXX-1111",
+              "transactionId": "TXN-SECRET-999",
+              "userId": 1234567
+            }
+          ],
+          "subscription": {
+            "applied": true,
+            "state": 2,
+            "text": "<span style=\"color: #0F0F0F;\">Diskonmu 10rb. Tambah 20rb lagi ya</span>"
+          }
+        }
+      ]
+    },
+    {
+      "deliveryOptionType": 5,
+      "enabled": false,
+      "disableReason": 4,
+      "eta": { "seconds": 1800 },
+      "paymentOptions": [
+        {
+          "orderDisabled": true,
+          "priceDetail": {
+            "outletFee": { "originalAmount": { "units": 4500 }, "amount": { "units": 4500 } },
+            "deliveryFee": { "originalAmount": { "units": 11000 }, "amount": { "units": 11000 } },
+            "platformFee": { "originalAmount": { "units": 2000 }, "amount": { "units": 2000 } },
+            "reimbursementFee": { "originalAmount": { "units": 0 }, "amount": { "units": 0 } }
+          },
+          "discounts": [],
+          "paymentMethods": [
+            {
+              "method": 4,
+              "title": "GoPay",
+              "amount": { "units": 987654 },
+              "token": "SECRET_SYNTHETIC_WALLET_TOKEN_DO_NOT_LEAK"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Monas Landmark",
+    "place_id": "PLACE-SYNTHETIC-001",
+    "address": "Gambir, Central Jakarta",
+    "latitude": -6.175392,
+    "longitude": 106.827153,
+    "is_serviceable": true,
+    "service_area_name": "jakarta",
+    "locality_name": "jakarta-pusat",
+    "service_area_id": "1",
+    "timezone": "Asia/Jakarta"
+  },
+  {
+    "name": "Dago Area",
+    "place_id": "PLACE-SYNTHETIC-002",
+    "address": "Coblong, Bandung",
+    "latitude": -6.8852,
+    "longitude": 107.6138,
+    "is_serviceable": true,
+    "service_area_name": "bandung",
+    "locality_name": "bandung-utara",
+    "service_area_id": "2",
+    "timezone": "Asia/Jakarta"
+  }
+]
